@@ -1,0 +1,25 @@
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Terraform (we’ll use later)
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Kubernetes / Helm temp files
+*.tgz
+
+# IDE files
+.vscode/
+.idea/
